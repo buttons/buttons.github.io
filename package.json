@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "bootstrap": "^5.3.9",
-    "github-buttons": "https://github.com/buttons/github-buttons/archive/v2.33.1.tar.gz",
+    "github-buttons": "https://github.com/buttons/github-buttons/archive/v2.33.2.tar.gz",
     "vue": "^3.5.47",
     "vue-github-button": "^3.1.3"
   },
